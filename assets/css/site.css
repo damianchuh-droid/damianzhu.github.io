@@ -187,10 +187,13 @@ nav { display: flex; flex-wrap: wrap; gap: .65rem clamp(.8rem, 3vw, 2.5rem); }
 .project-intro { padding-block: clamp(2rem, 5vw, 5rem) 1.4rem; }
 .project-intro h1 { margin-block: .75rem; }
 .project-intro p { max-width: 65ch; }
-.centered-project { text-align: center; }
-.centered-project :is(.project-intro p, .bat-gallery, .bat-proof-video, .tall-bike-inspiration) {
+.centered-project :is(.bat-gallery-frame, .bat-gallery-controls, .tall-bike-inspiration-photos) {
+  max-width: 52rem;
   margin-inline: auto;
 }
+.centered-project :is(.bat-gallery, .tall-bike-inspiration) { width: 100%; }
+.centered-project :is(.resole-video h2, .tall-bike-caption) { text-align: start; }
+.tall-bike-versions h3 { margin-inline-start: .75rem; }
 .project-diagram { min-height: 19rem; height: min(50vw, 32rem); margin-bottom: 1.25rem; }
 .stage { display: grid; grid-template-columns: minmax(10rem, 1fr) 2fr; gap: 1rem 2rem; }
 .stage h2 { font-size: clamp(1.65rem, 3vw, 3rem); }
@@ -583,6 +586,27 @@ nav { display: flex; flex-wrap: wrap; gap: .65rem clamp(.8rem, 3vw, 2.5rem); }
   min-height: 0;
   object-fit: contain;
 }
+.tall-bike-versions .project-intro-copy {
+  max-width: 65ch;
+  margin: .75rem 0 1rem;
+  margin-inline-start: .75rem;
+  text-align: start;
+  color: var(--muted);
+}
+.tall-bike-versions .project-intro-copy p + p { margin-top: .75rem; }
+@media (min-width: 761px) {
+  .tall-bike-versions [data-photos] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "title title" "copy photo" "copy controls";
+    align-items: start;
+    column-gap: clamp(1.5rem, 4vw, 4rem);
+  }
+  .tall-bike-versions h3 { grid-area: title; margin-bottom: .75rem; }
+  .tall-bike-versions .project-intro-copy { grid-area: copy; margin-top: 0; }
+  .tall-bike-versions .bat-gallery-frame { grid-area: photo; width: 100%; }
+  .tall-bike-versions .bat-gallery-controls { grid-area: controls; }
+}
 .tall-bike-versions .bat-gallery-frame {
   height: auto;
   padding: 0;
@@ -595,6 +619,17 @@ nav { display: flex; flex-wrap: wrap; gap: .65rem clamp(.8rem, 3vw, 2.5rem); }
   max-width: 100%;
   max-height: clamp(14rem, 55vw, 32rem);
   border: 1px solid var(--ink);
+}
+.tall-bike-versions .tall-bike-portrait-frame {
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  width: min(100%, clamp(10.5rem, 41.25vw, 24rem));
+  height: auto;
+  aspect-ratio: 3 / 4;
+}
+.tall-bike-versions .tall-bike-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .bat-gallery-controls {
   display: flex;
