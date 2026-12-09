@@ -6,7 +6,8 @@
   <meta name="description" content="Bionic Bat, a DizzyWorkz project.">
   <meta name="theme-color" content="#e9e9e9">
   <title>Bionic Bat — DizzyWorkz</title>
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="../assets/css/site.css?v=bat-video">
+  <script src="../assets/js/photo-gallery.js" defer></script>
   <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 </head>
 <body class="sketch-page">
@@ -26,8 +27,36 @@
   <main id="main" class="wrap">
     <header class="project-intro">
       <h1>Bionic Bat</h1>
-      <p>Project documentation coming soon.</p>
+      <p>The Bionic Bat project was inspired by the unique wing anatomy of bats, which differs significantly from that of birds. Unlike birds, bats have elongated finger bones and multiple articulated joints that support a flexible wing membrane, allowing greater control over wing geometry during flight.</p>
     </header>
+    <section class="bat-gallery" aria-labelledby="design-sketches" data-photo-label="Bionic Bat project photo"
+      data-photos="2278 2279 2280 2281 2282 2283 2284 2285 2286 2287 2288 2289 0076 0314 0308 0357">
+      <h2 id="design-sketches">Design Sketches + Early Prototypes</h2>
+      <div class="bat-gallery-frame">
+        <img src="../assets/images/bionic-bat/2278.jpg" alt="Bionic Bat project photo 1 of 16">
+      </div>
+      <div class="bat-gallery-controls">
+        <button type="button" data-step="-1" aria-label="Previous photo">←</button>
+        <output aria-live="polite">1 / 16</output>
+        <button type="button" data-step="1" aria-label="Next photo">→</button>
+      </div>
+    </section>
+    <section class="bat-gallery" aria-labelledby="proof-of-concept">
+      <h2 id="proof-of-concept">Proof of Concept</h2>
+      <video class="bat-proof-video" aria-labelledby="proof-of-concept" autoplay muted loop playsinline>
+        <source src="../assets/images/bionic-bat/proof-of-concept.mp4" type="video/mp4">
+      </video>
+    </section>
+    <section class="resole-video" aria-labelledby="bat-video-title">
+      <h2 id="bat-video-title">Watch the Video</h2>
+      <a class="resole-video-link" href="https://www.youtube.com/watch?v=Ov-a6KMWKJs&amp;t=9s">
+        <span class="bat-video-thumbnail" aria-hidden="true">
+          <img src="../assets/images/bionic-bat/video-thumbnail.jpg" width="828" height="465" alt="" loading="lazy">
+          <span class="resole-play">▶</span>
+        </span>
+        <span>Open on YouTube <span aria-hidden="true">↗</span></span>
+      </a>
+    </section>
   </main>
 </body>
 </html>

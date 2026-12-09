@@ -6,7 +6,8 @@
   <meta name="description" content="Tall Bike, a DizzyWorkz project.">
   <meta name="theme-color" content="#e9e9e9">
   <title>Tall Bike — DizzyWorkz</title>
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="../assets/css/site.css?v=tall-bike-photo-frames">
+  <script src="../assets/js/photo-gallery.js" defer></script>
   <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 </head>
 <body class="sketch-page">
@@ -26,8 +27,50 @@
   <main id="main" class="wrap">
     <header class="project-intro">
       <h1>Tall Bike</h1>
-      <p>Project documentation coming soon.</p>
+      <p>After watching the Zenga Bros’ documentary <cite>Tall Bikes Will Save the World</cite> and the Wide Car project on YouTube, I thought it would be fun to build a tall bike with my friends. We wanted to turn a ridiculous idea into something we could actually ride around town and maybe save the world.</p>
     </header>
+    <section class="tall-bike-inspiration" aria-labelledby="yellow-machines">
+      <h2 id="yellow-machines">Inspired by Yellow Machines</h2>
+      <div class="tall-bike-inspiration-photos">
+        <a href="https://www.redbull.tv/en/page/page:rrn:content:films:f00de989-b15c-5e14-8718-ae568466770d/tall-bikes-will-save-the-world">
+          <img src="../assets/images/tall-bike/zenga-bros.jpg" width="900" height="800" alt="">
+          <span class="tall-bike-link-icon" aria-hidden="true">↗</span>
+          <span class="tall-bike-caption">Tall Bikes Will Save the World</span>
+        </a>
+        <a href="https://www.youtube.com/watch?v=PvTyTUkuem8">
+          <img src="../assets/images/tall-bike/wide-car.jpg" width="900" height="800" alt="">
+          <span class="tall-bike-link-icon" aria-hidden="true">↗</span>
+          <span class="tall-bike-caption">I Built the WIDEST Street Legal Car</span>
+        </a>
+      </div>
+    </section>
+    <section class="bat-gallery tall-bike-versions" aria-labelledby="finding-title">
+      <h2 id="finding-title">F*cking Around &amp; Finding Out</h2>
+      <div aria-labelledby="version-one-title" role="group" data-photo-label="Tall Bike Version 1 photo"
+        data-photos="0265 9788 0138 0131 0286 0290 0297 9841 9835 0322">
+        <h3 id="version-one-title">Version 1</h3>
+        <div class="bat-gallery-frame">
+          <img src="../assets/images/tall-bike/version-1/0265.jpg" alt="Tall Bike Version 1 photo 1 of 10" loading="lazy">
+        </div>
+        <div class="bat-gallery-controls">
+          <button type="button" data-step="-1" aria-label="Previous photo">←</button>
+          <output aria-live="polite">1 / 10</output>
+          <button type="button" data-step="1" aria-label="Next photo">→</button>
+        </div>
+      </div>
+      <div aria-labelledby="version-two-title" role="group" data-photo-label="Tall Bike Version 2 photo"
+        data-photos="2 3 4 5 6 7 8 9 10 1">
+        <h3 id="version-two-title">Version 2</h3>
+        <div class="bat-gallery-frame">
+          <img src="../assets/images/tall-bike/version-2/2.jpg" alt="Tall Bike Version 2 photo 1 of 10" loading="lazy">
+        </div>
+        <div class="bat-gallery-controls">
+          <button type="button" data-step="-1" aria-label="Previous photo">←</button>
+          <output aria-live="polite">1 / 10</output>
+          <button type="button" data-step="1" aria-label="Next photo">→</button>
+        </div>
+      </div>
+    </section>
   </main>
 </body>
 </html>
