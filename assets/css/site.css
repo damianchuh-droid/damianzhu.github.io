@@ -194,6 +194,12 @@ nav { display: flex; flex-wrap: wrap; gap: .65rem clamp(.8rem, 3vw, 2.5rem); }
 .centered-project :is(.bat-gallery, .tall-bike-inspiration) { width: 100%; }
 .centered-project :is(.resole-video h2, .tall-bike-caption) { text-align: start; }
 .tall-bike-versions h3 { margin-inline-start: .75rem; }
+.tall-bike-action-photo {
+  display: block;
+  width: min(100%, 52rem);
+  height: auto;
+  margin: 0 auto 1.5rem;
+}
 .project-diagram { min-height: 19rem; height: min(50vw, 32rem); margin-bottom: 1.25rem; }
 .stage { display: grid; grid-template-columns: minmax(10rem, 1fr) 2fr; gap: 1rem 2rem; }
 .stage h2 { font-size: clamp(1.65rem, 3vw, 3rem); }
